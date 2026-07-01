@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6m0031/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘玄論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1853.xml
+    old_id: T45n1853
+hash: sha256:10aa3458f25e219ac791eb4435339a853bee01d746f950789187c03d982db69e
